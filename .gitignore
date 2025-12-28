@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual Environment
+venv/
+.env/
+
+# Credentials
+credentials.json
+
+
+# OS
+.DS_Store
+Thumbs.db
+
+logs/LOGS.md
