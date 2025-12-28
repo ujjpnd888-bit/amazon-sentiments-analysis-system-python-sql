@@ -15,4 +15,8 @@ credentials.json
 .DS_Store
 Thumbs.db
 
-logs/LOGS.md
+# Logs
+/LOGS.md
+
+#
+data/
